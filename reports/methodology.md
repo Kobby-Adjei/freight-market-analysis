@@ -12,6 +12,21 @@ strategies is how you separate findings that are real from findings that are an 
 searched.** A pattern that survives all three queries is trustworthy; one that only appears under one
 is suspect.
 
+### How the data was collected
+
+Collection used the **YouTube Data API v3** (the official, structured endpoint — not page scraping),
+run as a multi-step harvest pipeline orchestrated with the **Libretto** workflow framework (TypeScript,
+with Zod schema validation on inputs/outputs):
+
+1. **Search** each query → discover candidate videos.
+2. **Rank channels** by comment volume and engagement; keep the top channels.
+3. **Select videos** above a minimum comment count.
+4. **Pull comment threads** (paginated) and a capped sample of **reply** threads.
+5. Persist raw API payloads, then normalize → enrich → analyze.
+
+The reply sample was capped (≈500 threads), so "answer-rate" style measures are directional, not exact
+— a limitation noted wherever it applies.
+
 ## Source-of-truth rule
 
 Heuristic labels are used only to *navigate*. Every headline number is re-derived from the **raw

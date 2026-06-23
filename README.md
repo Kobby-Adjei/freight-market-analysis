@@ -27,7 +27,9 @@ skip — **how to tell a real signal from an artifact of how the data was collec
 
 Most portfolio analyses run pandas on a clean Kaggle CSV. This one:
 
-1. **Sourced its own real-world data** (browser-automated public-comment collection).
+1. **Sourced its own real-world data** — collected via the **YouTube Data API v3**, orchestrated as a
+   multi-step harvest pipeline (search → rank channels → select videos → pull comment threads → pull
+   replies) using the **Libretto** workflow framework.
 2. **Treated the data as guilty until proven innocent** — every aggregate is decomposed by source
    before it's trusted, opinions are separated from behavioral evidence, and engagement (likes) is
    never mistreated as prevalence.
@@ -58,9 +60,11 @@ Or open [`notebooks/freight_analysis.ipynb`](notebooks/freight_analysis.ipynb).
 | `figures/` | generated charts |
 
 ## Stack
-Python · pandas · matplotlib · regex/NLP-lite text mining · data collection via browser automation.
+Python · pandas · matplotlib · regex / lightweight text mining · YouTube Data API v3 · Libretto
+(TypeScript) workflow orchestration for the collection pipeline.
 
 ## Ethics
-Comments were posted publicly on YouTube. This repo does **not** republish commenter identities —
-display names and channel IDs are dropped and replaced with salted hashes. No API keys or private
-data are included. See [`data/README.md`](data/README.md).
+Data was collected through the **official YouTube Data API** (not scraping). Comments are public, but
+this repo still does **not** republish commenter identities — display names and channel IDs are dropped
+and replaced with salted hashes. The API key lives in an untracked `.env`; no keys or private data are
+in the repo. See [`data/README.md`](data/README.md).

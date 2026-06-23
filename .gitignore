@@ -19,3 +19,6 @@ venv/
 
 # OS
 .DS_Store
+
+# Private study notes — keep out of public repo
+LEARNING-NOTES.md
