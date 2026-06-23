@@ -1,6 +1,7 @@
 # Freight Brokerage Market — Comment Analysis
 
-A from-scratch data analysis of **~42,000 YouTube comments** across three harvests of the freight-
+A from-scratch data analysis of **~42,000 collected YouTube comments (≈30,600 unique** after removing
+cross-harvest overlap) across three harvests of the freight-
 brokerage niche: who's actually in this market, what they struggle with, and — the part most analyses
 skip — **how to tell a real signal from an artifact of how the data was collected.**
 

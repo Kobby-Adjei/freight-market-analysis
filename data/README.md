@@ -3,7 +3,7 @@
 ## `sample_comments.csv` — 500 anonymized comments
 
 A random, seeded sample (seed=7) drawn from one of the three harvests, shipped so the analysis runs
-end-to-end without any private data. The full study used ~42,000 comments.
+end-to-end without any private data. The full study used ~42,000 collected comments (≈30,600 unique).
 
 ### Columns
 

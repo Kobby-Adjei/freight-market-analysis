@@ -4,7 +4,8 @@
 
 Three independent harvests of YouTube comments from the freight-brokerage niche, each using a
 different set of search queries (education-leaning, compliance-leaning, and neutral-industry).
-~42,000 comments total across ~90 videos and ~24 channels. Each comment was enriched with heuristic
+~42,000 comments collected (≈30,600 unique after removing cross-harvest overlap) across 216 videos and
+47 channels. Each comment was enriched with heuristic
 labels (topic, persona, intent, pain point, a signal score) and time fields.
 
 The three-query design was deliberate: **running the same analysis under different collection

@@ -1,6 +1,6 @@
 # Findings
 
-Full study: ~42,000 comments across three harvests. Numbers below are from the complete dataset;
+Full study: ~42,000 comments collected across three harvests (≈30,600 unique after dedup). Numbers below are from the complete dataset;
 the shipped 500-row sample reproduces the same patterns at small scale.
 
 ## 1. Audience: a career-entry market, not a buyer's market
@@ -33,8 +33,10 @@ strong evidence they're real and query-independent:
 
 "Cut out the middleman" / disintermediation / distrust language is a small share of comments (~2%)
 but a large share of all *likes* (~9–15%). Under neutral queries it sharpened from "is this a scam"
-into "why does the broker role exist at all." The single most-liked comment across the whole corpus
-was a one-line complaint about a broker. The emotional center of this niche is distrust of the role.
+into "why does the broker role exist at all." The most-liked *freight-related* comment in the corpus
+(≈2,900 likes) was a one-line complaint about a broker. (The single highest-liked comment overall was
+off-topic sales content that one query strategy accidentally pulled in — itself a contamination finding,
+see §4.) The emotional center of this niche is distrust of the broker role.
 
 ## 4. The fake trend I caught
 
